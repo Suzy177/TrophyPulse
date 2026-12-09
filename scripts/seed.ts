@@ -6,7 +6,7 @@
  */
 import 'dotenv/config'
 import { sql as dsql } from 'drizzle-orm'
-import { db, sql } from '../lib/db'
+import { closeDb, db } from '../lib/db'
 import { eloDelta } from '../lib/elo'
 import { events, freeAgents, matches, news, players, teams } from '../lib/schema'
 
@@ -115,4 +115,4 @@ async function main() {
   console.log(`Seeded ${ts.length} teams, ${ts.length * 6} players, ${evs.length} events, ${list.length + 1} matches.`)
 }
 
-main().catch(e => { console.error(e); process.exitCode = 1 }).finally(() => sql.end())
+main().catch(e => { console.error(e); process.exitCode = 1 }).finally(closeDb)
