@@ -54,12 +54,12 @@ async function main() {
   }))))
 
   const evs = await db.insert(events).values([
-    { slug: 'winter-siege-invitational', name: 'Winter Siege Invitational', startDate: day(-8), endDate: day(12), prizePool: 50000, teamCount: 16, region: 'Global', organizer: 'Warlog', format: 'Groups into double elimination' },
+    { slug: 'winter-siege-invitational', name: 'Winter Siege Invitational', startDate: day(-8), endDate: day(12), prizePool: 50000, teamCount: 16, region: 'Global', organizer: 'TrophyPulse', format: 'Groups into double elimination' },
     { slug: 'mena-clash-masters', name: 'MENA Clash Masters', startDate: day(-4), endDate: day(10), prizePool: 30000, teamCount: 12, region: 'MENA', organizer: 'Desert Forge Esports', format: 'Round robin, top 4 playoffs' },
-    { slug: 'open-qualifier-12', name: 'Open Qualifier 12', startDate: day(5), endDate: day(5), prizePool: 2000, teamCount: 64, region: 'Global', organizer: 'Warlog', format: 'Single elimination, best of 1' },
+    { slug: 'open-qualifier-12', name: 'Open Qualifier 12', startDate: day(5), endDate: day(5), prizePool: 2000, teamCount: 64, region: 'Global', organizer: 'TrophyPulse', format: 'Single elimination, best of 1' },
     { slug: 'sea-monsoon-league', name: 'SEA Monsoon League', startDate: day(19), endDate: day(47), prizePool: 15000, teamCount: 10, region: 'SEA', organizer: 'Monsoon Gaming', format: 'Weekly league, best of 3 finals' },
     { slug: 'elixir-cup-season-4', name: 'Elixir Cup Season 4', startDate: day(32), endDate: day(55), prizePool: 25000, teamCount: 32, region: 'Global', organizer: 'Elixir Cup', format: 'Swiss into top 8 bracket' },
-    { slug: 'autumn-raid-championship', name: 'Autumn Raid Championship', startDate: day(-66), endDate: day(-23), prizePool: 100000, teamCount: 24, region: 'Global', organizer: 'Warlog', format: 'Groups into double elimination', winnerTeamId: T.ember.id },
+    { slug: 'autumn-raid-championship', name: 'Autumn Raid Championship', startDate: day(-66), endDate: day(-23), prizePool: 100000, teamCount: 24, region: 'Global', organizer: 'TrophyPulse', format: 'Groups into double elimination', winnerTeamId: T.ember.id },
     { slug: 'eu-stronghold-series', name: 'EU Stronghold Series', startDate: day(-38), endDate: day(-10), prizePool: 20000, teamCount: 16, region: 'EU', organizer: 'Stronghold Series', format: 'Double elimination', winnerTeamId: T.ironroot.id },
     { slug: 'copa-muralla', name: 'Copa Muralla', startDate: day(-90), endDate: day(-75), prizePool: 8000, teamCount: 12, region: 'LATAM', organizer: 'Muralla GG', format: 'Round robin', winnerTeamId: T['hollow-crown'].id },
   ]).returning()

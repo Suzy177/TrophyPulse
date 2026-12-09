@@ -3,10 +3,10 @@ import { createHmac, timingSafeEqual } from 'node:crypto'
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 
-const COOKIE = 'warlog_admin'
+const COOKIE = 'trophypulse_admin'
 
 function token(password: string) {
-  return createHmac('sha256', password).update('warlog-admin-session-v1').digest('hex')
+  return createHmac('sha256', password).update('trophypulse-admin-session-v1').digest('hex')
 }
 
 function safeEqual(a: string, b: string) {

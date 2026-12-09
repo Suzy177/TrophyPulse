@@ -1,8 +1,8 @@
-# Warlog
+# TrophyPulse
 
 A competitive Clash of Clans esports hub: live war scoreboards, upcoming matches and results, Elo power rankings, team and player directories, free agents, tournaments and news. Built with Next.js 16 (App Router), Drizzle ORM and Postgres.
 
-"Warlog" is a working name. Not affiliated with or endorsed by Supercell.
+Not affiliated with or endorsed by Supercell.
 
 ## What's in it
 
